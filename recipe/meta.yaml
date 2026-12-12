@@ -4,7 +4,7 @@
 
 package:
   name: r-sm
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   fn: sm_{{ version }}.tar.gz
@@ -17,7 +17,7 @@ source:
 build:
   # Checking windows to see if it passes. Uncomment the line if it fails.
   # skip: true  # [win]
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
